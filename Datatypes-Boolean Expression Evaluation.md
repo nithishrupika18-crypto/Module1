@@ -31,3 +31,4 @@ print("d:", d)
 <img width="1850" height="107" alt="image" src="https://github.com/user-attachments/assets/451aed76-bf32-4cab-a03e-0ad1fbe554be" />
 
 ## Result
+The given program is executed
